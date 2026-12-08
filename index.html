@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html lang="en-GB" class="scroll-smooth">
 <head>
+    <!-- Cookie consent defaults (Google Consent Mode v2): nothing is stored until the visitor accepts -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  (function(){
+    var c = null; try { c = localStorage.getItem('cookie_consent'); } catch(e) {}
+    var g = c === 'granted' ? 'granted' : 'denied';
+    gtag('consent', 'default', {
+      analytics_storage: g, ad_storage: g, ad_user_data: g, ad_personalization: g,
+      wait_for_update: 500
+    });
+  })();
+</script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSQLKK5C"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -17,6 +30,7 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
+try { if (localStorage.getItem('cookie_consent') !== 'granted') { fbq('consent', 'revoke'); } } catch(e) { fbq('consent', 'revoke'); }
 fbq('init', '1485795380152608');
 fbq('track', 'PageView');
 </script>
@@ -115,12 +129,6 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
         }
     </style>
 </head>
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSQLKK5C"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
 <body class="min-h-screen flex flex-col antialiased selection:bg-brandAccent selection:text-white">
 
     <!-- Top Announcement & Contact Bar -->
@@ -1193,6 +1201,59 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
             // Scroll user cleanly to the form
             document.getElementById('contact').scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
+    </script>
+
+    <!-- Cookie consent banner -->
+    <div id="cookieBanner" class="fixed bottom-0 inset-x-0 z-50 p-4 hidden" role="dialog" aria-live="polite" aria-label="Cookie consent">
+        <div class="max-w-3xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-xl p-5 text-xs text-slate-700 flex flex-col md:flex-row md:items-center gap-4">
+            <p class="flex-1 leading-relaxed">
+                We use cookies from Google Analytics and Meta to understand how visitors use this site and to measure our adverts. They are only set if you accept.
+                See our <button type="button" onclick="openModal('privacyModal')" class="underline font-bold">Privacy Policy</button>.
+            </p>
+            <div class="flex gap-2 flex-shrink-0">
+                <button type="button" id="cookieReject" class="px-4 py-2.5 rounded-xl border border-slate-300 font-bold hover:bg-slate-100">Reject</button>
+                <button type="button" id="cookieAccept" class="px-4 py-2.5 rounded-xl border border-slate-300 font-bold hover:bg-slate-100">Accept</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Cookie consent: remember the choice and tell Google and Meta
+        (function () {
+            var banner = document.getElementById('cookieBanner');
+            var stored = null; try { stored = localStorage.getItem('cookie_consent'); } catch (e) {}
+            if (!stored) banner.classList.remove('hidden');
+            function choose(value) {
+                try { localStorage.setItem('cookie_consent', value); } catch (e) {}
+                var g = value === 'granted' ? 'granted' : 'denied';
+                gtag('consent', 'update', { analytics_storage: g, ad_storage: g, ad_user_data: g, ad_personalization: g });
+                if (window.fbq) fbq('consent', value === 'granted' ? 'grant' : 'revoke');
+                banner.classList.add('hidden');
+            }
+            document.getElementById('cookieAccept').addEventListener('click', function () { choose('granted'); });
+            document.getElementById('cookieReject').addEventListener('click', function () { choose('denied'); });
+        })();
+
+        // Lead tracking: contact form sends and email link clicks go to Google Analytics (generate_lead) and the Meta Pixel (Lead)
+        (function () {
+            function trackLead(method) {
+                try { gtag('event', 'generate_lead', { method: method }); } catch (e) {}
+                try { if (window.fbq) fbq('track', 'Lead'); } catch (e) {}
+            }
+            var form = document.querySelector('form[action*="formsubmit.co"]');
+            if (form) {
+                form.addEventListener('submit', function (e) {
+                    if (form.dataset.leadSent) return;
+                    e.preventDefault();
+                    form.dataset.leadSent = '1';
+                    trackLead('contact_form');
+                    // Give the tracking a moment to send before leaving for the form service
+                    setTimeout(function () { form.submit(); }, 400);
+                });
+            }
+            document.querySelectorAll('a[href^="mailto:"]').forEach(function (a) {
+                a.addEventListener('click', function () { trackLead('email'); });
+            });
+        })();
     </script>
 </body>
 </html>
