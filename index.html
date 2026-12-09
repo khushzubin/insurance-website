@@ -41,6 +41,8 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title>Khushnama Davar | Financial Resiliency Advisor</title>
+    <meta name="description" content="Khushnama Davar, Financial Resiliency Advisor. Tailored protection advice on life cover, income protection, critical illness cover and home insurance. Book a free call.">
+    <link rel="canonical" href="https://khushinsurance.co.uk/">
     
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -183,6 +185,7 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
                 <a href="#wills" class="hover:text-brandAccent transition">Estate Planning</a>
                 <a href="#credentials" class="hover:text-brandAccent transition">Regulatory Credentials</a>
                 <a href="#contact" class="hover:text-brandAccent transition">Contact</a>
+                <a href="#book-call" class="whitespace-nowrap px-4 py-2 bg-brandAccent hover:bg-brandAccentDark text-white rounded-xl shadow-glow-emerald transition">Book a free call</a>
             </nav>
 
             <!-- Mobile Menu Toggle Button -->
@@ -207,6 +210,52 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
             </div>
         </div>
     </header>
+
+    <!-- Book a free call: short form at the top of the page -->
+    <section id="book-call" class="bg-brandPrimary text-white px-4 sm:px-6 lg:px-8 py-5 relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <form action="https://formsubmit.co/khushzubin@gmail.com" method="POST" data-lead-method="book_call_form" class="grid gap-3 lg:grid-cols-12 items-end text-xs">
+                <input type="hidden" name="_subject" value="New Website Free Call Request">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_cc" value="khushnama.davar@accessfs.co.uk">
+                <div class="lg:col-span-3 space-y-1">
+                    <h2 class="font-display font-extrabold text-lg flex items-center gap-2"><i class="fa-solid fa-calendar-check text-brandAccent"></i> Book a free call</h2>
+                    <p class="text-slate-300 font-medium">Leave your details and I'll call you back.</p>
+                </div>
+                <div class="lg:col-span-2 space-y-1">
+                    <label for="callName" class="font-bold text-slate-200">Name *</label>
+                    <input type="text" name="name" id="callName" required placeholder="John Smith" class="w-full p-2.5 rounded-xl text-brandPrimary bg-white border border-slate-200 focus:outline-none focus:border-brandAccent">
+                </div>
+                <div class="lg:col-span-2 space-y-1">
+                    <label for="callPhone" class="font-bold text-slate-200">Phone *</label>
+                    <input type="tel" name="phone" id="callPhone" required placeholder="07123 456 789" class="w-full p-2.5 rounded-xl text-brandPrimary bg-white border border-slate-200 focus:outline-none focus:border-brandAccent">
+                </div>
+                <div class="lg:col-span-3 space-y-1">
+                    <label for="callTopic" class="font-bold text-slate-200">What would you like to talk about?</label>
+                    <select name="topic" id="callTopic" class="w-full p-2.5 rounded-xl text-brandPrimary bg-white border border-slate-200 focus:outline-none focus:border-brandAccent font-medium">
+                        <option value="Comprehensive Protection Review">Comprehensive Protection Review</option>
+                        <option value="Life Insurance (Term)">Term Life Cover</option>
+                        <option value="Income Protection">Income Protection</option>
+                        <option value="Critical Illness Cover">Critical Illness Cover</option>
+                        <option value="Home & Contents Insurance">Home & Contents Insurance</option>
+                        <option value="Whole-of-Life Policies">Whole-of-Life Policies</option>
+                        <option value="Estate Planning / Will Writing">Estate Planning / Will Writing</option>
+                    </select>
+                </div>
+                <div class="lg:col-span-2">
+                    <button type="submit" class="w-full py-3 bg-brandAccent hover:bg-brandAccentDark text-white font-bold text-sm rounded-xl shadow-glow-emerald transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-phone"></i><span>Call me back</span>
+                    </button>
+                </div>
+                <label class="lg:col-span-12 flex items-start gap-2 text-slate-300 font-medium cursor-pointer">
+                    <input type="checkbox" name="privacy_consent" required class="mt-0.5 rounded border-slate-300 text-brandAccent flex-shrink-0">
+                    <span>I consent to my personal data being processed in accordance with the
+                        <button type="button" onclick="openModal('privacyModal')" class="underline font-bold text-white hover:text-brandAccent">Privacy Policy</button> for the purpose of handling my enquiry.</span>
+                </label>
+            </form>
+        </div>
+    </section>
 
     <!-- Hero Section -->
     <section id="hero" class="relative py-12 md:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto z-10">
@@ -1241,17 +1290,17 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
                 try { gtag('event', 'generate_lead', { method: method, lead_topic: topic }); } catch (e) {}
                 try { if (window.fbq) fbq('track', 'Lead', { content_category: topic }); } catch (e) {}
             }
-            var form = document.querySelector('form[action*="formsubmit.co"]');
-            if (form) {
+            // Both forms: the "Book a free call" form at the top and the contact form
+            document.querySelectorAll('form[action*="formsubmit.co"]').forEach(function (form) {
                 form.addEventListener('submit', function (e) {
                     if (form.dataset.leadSent) return;
                     e.preventDefault();
                     form.dataset.leadSent = '1';
-                    trackLead('contact_form', (form.querySelector('[name="topic"]') || {}).value);
+                    trackLead(form.dataset.leadMethod || 'contact_form', (form.querySelector('[name="topic"]') || {}).value);
                     // Give the tracking a moment to send before leaving for the form service
                     setTimeout(function () { form.submit(); }, 400);
                 });
-            }
+            });
             document.querySelectorAll('a[href^="mailto:"]').forEach(function (a) {
                 a.addEventListener('click', function () { trackLead('email'); });
             });
