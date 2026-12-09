@@ -1235,9 +1235,11 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
 
         // Lead tracking: contact form sends and email link clicks go to Google Analytics (generate_lead) and the Meta Pixel (Lead)
         (function () {
-            function trackLead(method) {
-                try { gtag('event', 'generate_lead', { method: method }); } catch (e) {}
-                try { if (window.fbq) fbq('track', 'Lead'); } catch (e) {}
+            // topic = the product the visitor picked on the form (no personal details are sent)
+            function trackLead(method, topic) {
+                topic = topic || 'Not stated';
+                try { gtag('event', 'generate_lead', { method: method, lead_topic: topic }); } catch (e) {}
+                try { if (window.fbq) fbq('track', 'Lead', { content_category: topic }); } catch (e) {}
             }
             var form = document.querySelector('form[action*="formsubmit.co"]');
             if (form) {
@@ -1245,7 +1247,7 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
                     if (form.dataset.leadSent) return;
                     e.preventDefault();
                     form.dataset.leadSent = '1';
-                    trackLead('contact_form');
+                    trackLead('contact_form', (form.querySelector('[name="topic"]') || {}).value);
                     // Give the tracking a moment to send before leaving for the form service
                     setTimeout(function () { form.submit(); }, 400);
                 });
