@@ -493,6 +493,9 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
             <button onclick="switchPolicyTab('life')" id="tab-btn-life" class="policy-tab-btn px-4 py-2.5 rounded-xl font-bold text-xs whitespace-nowrap transition flex items-center gap-2 bg-white text-brandSecondary hover:text-brandPrimary border border-slate-200">
                 <i class="fa-solid fa-heart-pulse"></i> Term Life Cover
             </button>
+            <button onclick="switchPolicyTab('family')" id="tab-btn-family" class="policy-tab-btn px-4 py-2.5 rounded-xl font-bold text-xs whitespace-nowrap transition flex items-center gap-2 bg-white text-brandSecondary hover:text-brandPrimary border border-slate-200">
+                <i class="fa-solid fa-house-user"></i> Family Income
+            </button>
             <button onclick="switchPolicyTab('critical')" id="tab-btn-critical" class="policy-tab-btn px-4 py-2.5 rounded-xl font-bold text-xs whitespace-nowrap transition flex items-center gap-2 bg-white text-brandSecondary hover:text-brandPrimary border border-slate-200">
                 <i class="fa-solid fa-notes-medical"></i> Critical Illness
             </button>
@@ -514,7 +517,7 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
 
         <!-- Dynamic Policy Display Container -->
         <div id="policyDisplayContainer" class="custom-card rounded-3xl p-6 sm:p-10 shadow-soft-card space-y-8">
-            <!-- All five write-ups are written into the page so search engines can read them. The tabs show one panel at a time.
+            <!-- All six write-ups are written into the page so search engines can read them. The tabs show one panel at a time.
                  Exclusions are shown with EQUAL PROMINENCE to benefits. -->
 
             <!-- Home & Contents -->
@@ -594,6 +597,51 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
                         <div class="space-y-1">
                             <span class="text-[10px] text-brandAccent font-bold uppercase tracking-wider block">Advisor Review</span>
                             <h4 class="font-display font-bold text-base text-white">Discuss Term Life Cover</h4>
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed font-medium">Every situation is different. Book a call to discuss how this cover fits into your wider financial plan.</p>
+                        <a href="https://calendly.com/khushnama-davar-accessfs/30min" target="_blank" data-calendly class="w-full py-3 bg-brandAccent hover:bg-brandAccentDark text-white font-bold text-xs rounded-xl shadow-glow-emerald transition flex items-center justify-center gap-2"><i class="fa-solid fa-calendar-check"></i><span>Schedule Discussion</span></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Family Income Benefit (compliance approved December 2026) -->
+            <div id="policy-panel-family" class="policy-panel hidden">
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-8 space-y-6">
+                        <div class="space-y-2">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 bg-slate-100 text-brandPrimary rounded-full text-xs font-bold">
+                                <i class="fa-solid fa-house-user text-brandAccent"></i>
+                                <span>Protection Write-Up</span>
+                            </div>
+                            <h3 class="font-display font-bold text-2xl text-brandPrimary">Family Income Benefit</h3>
+                            <p class="text-xs sm:text-sm font-semibold text-brandAccentDark">Life cover that pays your family a monthly income, not one lump sum.</p>
+                        </div>
+                        <p class="text-xs sm:text-sm text-brandSecondary leading-relaxed bg-slate-50 p-4 rounded-2xl border border-slate-200/80 font-medium">Family income benefit is life cover that pays a monthly income instead of one lump sum. If you die during the term, your family gets a regular income until the term ends (Source: Which?, 2026).</p>
+                        <div class="space-y-3">
+                            <h4 class="font-display font-bold text-sm text-brandPrimary">Key Benefits &amp; Features:</h4>
+                            <ul class="space-y-2 text-xs sm:text-sm text-brandSecondary font-medium">
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-brandAccent mt-0.5 text-sm"></i><span>A monthly income for everyday bills, with no large sum to manage (Source: MoneySuperMarket, 2026)</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-brandAccent mt-0.5 text-sm"></i><span>HMRC says the payments are not treated as income (Source: HMRC, 2026). This is general information, not tax advice.</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-brandAccent mt-0.5 text-sm"></i><span>It usually costs less than level life cover, because each year there are fewer payments left to make (Source: Which?, 2026)</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-brandAccent mt-0.5 text-sm"></i><span>Choose a level income, which stays the same, or an increasing income, which rises each year. An increasing income costs more from the start (Source: Which?, 2026).</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-brandAccent mt-0.5 text-sm"></i><span>It can be written in trust, so you choose who looks after the payments for your children (Source: Which?, 2026)</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-brandAccent mt-0.5 text-sm"></i><span>Critical illness cover can usually be added, so the income can also start if you are diagnosed with a specified serious illness. Each insurer defines the illnesses it covers, and adding it costs more (Source: MoneySuperMarket, 2026).</span></li>
+                            </ul>
+                        </div>
+                        <div class="p-4 bg-emerald-50/60 rounded-2xl border border-emerald-100 text-xs sm:text-sm space-y-1">
+                            <span class="font-bold text-brandAccentDark block">Practical Application:</span>
+                            <p class="text-slate-700 leading-relaxed font-medium">Illustrative example (not a real claim): a parent sets up a policy paying £2,000 a month, with a term that ends when their youngest child turns 21, 18 years away. If they died 6 years into the term, their family would receive £2,000 a month for the remaining 12 years. If they died after the term ended, nothing would be paid.</p>
+                            <p class="text-slate-700 leading-relaxed font-medium">Many families pair it with decreasing term cover to clear a repayment mortgage, and use family income benefit for everyday living costs (Source: MoneySuperMarket, 2026).</p>
+                        </div>
+                        <div class="p-4 bg-slate-100 rounded-2xl border border-slate-200 space-y-1">
+                            <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-brandPrimary"><i class="fa-solid fa-circle-exclamation text-amber-600"></i><span>Policy Exclusions &amp; Important Conditions:</span></div>
+                            <p class="text-xs sm:text-sm text-slate-800 leading-relaxed font-medium">It pays only if a claim happens during the term. If a claim happens after the term ends, nothing is paid (Source: Which?, 2026). The price depends on your age, health, the income you choose and the term. Standard policy exclusions: misrepresentation of health or lifestyle history during the application, or suicide clauses within the first 12 to 24 months.</p>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-4 bg-slate-900 text-white p-6 rounded-2xl space-y-5 border border-slate-800">
+                        <div class="space-y-1">
+                            <span class="text-[10px] text-brandAccent font-bold uppercase tracking-wider block">Advisor Review</span>
+                            <h4 class="font-display font-bold text-base text-white">Discuss Family Income Benefit</h4>
                         </div>
                         <p class="text-xs text-slate-300 leading-relaxed font-medium">Every situation is different. Book a call to discuss how this cover fits into your wider financial plan.</p>
                         <a href="https://calendly.com/khushnama-davar-accessfs/30min" target="_blank" data-calendly class="w-full py-3 bg-brandAccent hover:bg-brandAccentDark text-white font-bold text-xs rounded-xl shadow-glow-emerald transition flex items-center justify-center gap-2"><i class="fa-solid fa-calendar-check"></i><span>Schedule Discussion</span></a>
@@ -1297,7 +1345,9 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
         let selectedDependents = 2;
 
         window.onload = function() {
-            switchPolicyTab('home');
+            // Visitors from the family income benefit ads see the Family Income write-up first
+            var fromFamilyAd = /family income/i.test(new URLSearchParams(location.search).get('utm_campaign') || '');
+            switchPolicyTab(fromFamilyAd ? 'family' : 'home');
             updateCalculator();
         };
 
