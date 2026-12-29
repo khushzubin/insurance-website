@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+    <!-- Cookie consent defaults (Google Consent Mode v2): nothing is stored until the visitor accepts -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  (function(){
+    var c = null; try { c = localStorage.getItem('cookie_consent'); } catch(e) {}
+    var g = c === 'granted' ? 'granted' : 'denied';
+    gtag('consent', 'default', {
+      analytics_storage: g, ad_storage: g, ad_user_data: g, ad_personalization: g,
+      wait_for_update: 500
+    });
+  })();
+</script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSQLKK5C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+    <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+try { if (localStorage.getItem('cookie_consent') !== 'granted') { fbq('consent', 'revoke'); } } catch(e) { fbq('consent', 'revoke'); }
+fbq('init', '1485795380152608');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Home &amp; Contents Insurance Advice | Khushnama Davar</title>
+    <meta name="description" content="Safeguard your structure, belongings, and household continuity. Key benefits, exclusions and how to book a free call with Khushnama Davar.">
+    <link rel="canonical" href="https://khushinsurance.co.uk/home-insurance.html">
+    <meta name="author" content="Khushnama Davar">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310B981'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='28' fill='white'%3EKD%3C/text%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:url" content="https://khushinsurance.co.uk/home-insurance.html">
+    <meta property="og:title" content="Home &amp; Contents Insurance Advice | Khushnama Davar">
+    <meta property="og:description" content="Safeguard your structure, belongings, and household continuity. Key benefits, exclusions and how to book a free call with Khushnama Davar.">
+    <meta property="og:image" content="https://khushinsurance.co.uk/khushnama-davar.jpg">
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome 6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            background-color: #F8FAFC;
+            color: #0F172A;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .glass-header {
+            background: rgba(15, 23, 42, 0.96);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid #1E293B;
+        }
+
+        .custom-card {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .custom-card:hover {
+            border-color: #10B981;
+            box-shadow: 0 12px 30px -8px rgba(16, 185, 129, 0.18);
+            transform: translateY(-2px);
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 99px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #F1F5F9;
+        }
+
+        .tab-active {
+            background-color: #0F172A !important;
+            color: #FFFFFF !important;
+            border-color: #0F172A !important;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+        }
+
+        /* Enquiry form and mobile call bar */
+        .form-intro { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+        .form-intro img { width: 64px; height: 64px; border-radius: 16px; object-fit: cover; object-position: top; flex-shrink: 0; }
+        .form-intro-title { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 21px; line-height: 1.2; }
+        .form-intro-text { font-size: 14px; line-height: 1.45; color: #CBD5E1; margin-top: 4px; }
+        #callBar { display: none; }
+        @media (min-width: 1024px) { .form-intro.home-default { display: none; } }
+        @media (max-width: 1023px) {
+            #book-call input:not([type="checkbox"]), #book-call select,
+            #contact input:not([type="checkbox"]), #contact select, #contact textarea { font-size: 16px; }
+            #book-call label, #book-call p { font-size: 14px; }
+            #book-call .form-consent { order: 1; }
+            #book-call .form-send { order: 2; }
+            #callBar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: flex; gap: 10px;
+                padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: #0F172A; border-top: 1px solid #334155; }
+            #callBar.off { display: none; }
+            #callBar a { flex: 1; min-height: 46px; display: flex; align-items: center; justify-content: center; gap: 8px;
+                border-radius: 12px; color: #fff; font-weight: 700; font-size: 14px; }
+            #callBar .bar-call { border: 1px solid #64748B; }
+            #callBar .bar-book { background: #047857; }
+            footer { padding-bottom: 110px !important; }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-brandAccent selection:text-white">
+
+    <!-- Top Announcement & Contact Bar -->
+    <div class="bg-slate-950 text-white text-xs py-2 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            
+            <div class="flex items-center space-x-4 sm:space-x-6">
+                <a href="mailto:khushnama.davar@accessfs.co.uk" class="hover:text-brandAccent transition flex items-center gap-1.5 font-medium">
+                    <i class="fa-solid fa-envelope text-brandAccent"></i>
+                    <span class="hidden sm:inline">khushnama.davar@accessfs.co.uk</span>
+                    <span class="sm:hidden">Email</span>
+                </a>
+                <a href="tel:+447391855559" class="hover:text-brandAccent transition flex items-center gap-1.5 font-medium">
+                    <i class="fa-solid fa-phone text-brandAccent"></i>
+                    <span>07391 855559</span>
+                </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="flex items-center space-x-3 text-slate-300">
+                <span class="text-[11px] font-semibold text-slate-400 mr-1 hidden lg:inline">Connect with Khushnama:</span>
+                <a href="https://www.facebook.com/profile.php?id=61590734737769&locale=en_GB" target="_blank" rel="noopener" class="hover:text-brandAccent transition p-1" title="Facebook Page">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/khushnama.davar/" target="_blank" rel="noopener" class="hover:text-brandAccent transition p-1" title="Instagram Profile">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-40 glass-header shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
+            
+            <!-- Brand Identity -->
+            <a href="/" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 rounded-xl bg-brandAccent text-white flex items-center justify-center font-display font-black text-lg shadow-glow-emerald">
+                    KD
+                </div>
+                <div>
+                    <span class="font-display font-extrabold text-base text-white leading-tight block">Khushnama Davar</span>
+                    <span class="text-[11px] text-brandAccent font-bold tracking-wide block">
+                        Financial Resiliency Advisor
+                    </span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden lg:flex items-center space-x-8 text-xs font-bold text-slate-300">
+                <a href="/#about" class="hover:text-brandAccent transition">About Khushnama</a>
+                <a href="/#pillars" class="hover:text-brandAccent transition">Advisory Pillars</a>
+                <a href="/#policies" class="hover:text-brandAccent transition">Protection Write-Ups</a>
+                <a href="/#calculator" class="hover:text-brandAccent transition">Resilience Estimator</a>
+                <a href="/#wills" class="hover:text-brandAccent transition">Estate Planning</a>
+                <a href="/#credentials" class="hover:text-brandAccent transition">Regulatory Credentials</a>
+                <a href="/#contact" class="hover:text-brandAccent transition">Contact</a>
+                <a href="#book-call" class="whitespace-nowrap px-4 py-2 bg-brandAccent hover:bg-brandAccentDark text-white rounded-xl shadow-glow-emerald transition">Book a free call</a>
+            </nav>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-slate-300 hover:text-white focus:outline-none" aria-label="Toggle Navigation">
+                <i id="menuIcon" class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-slate-900 border-b border-slate-800 px-4 py-5 space-y-3 text-slate-200">
+            <a href="/#about" onclick="toggleMobileMenu()" class="block text-sm font-bold hover:text-brandAccent">About Khushnama</a>
+            <a href="/#pillars" onclick="toggleMobileMenu()" class="block text-sm font-bold hover:text-brandAccent">Advisory Pillars</a>
+            <a href="/#policies" onclick="toggleMobileMenu()" class="block text-sm font-bold hover:text-brandAccent">Protection Write-Ups</a>
+            <a href="/#calculator" onclick="toggleMobileMenu()" class="block text-sm font-bold hover:text-brandAccent">Resilience Estimator</a>
+            <a href="/#wills" onclick="toggleMobileMenu()" class="block text-sm font-bold hover:text-brandAccent">Estate Planning</a>
+            <a href="/#credentials" onclick="toggleMobileMenu()" class="block text-sm font-bold hover:text-brandAccent">Regulatory Credentials</a>
+            <a href="/#contact" onclick="toggleMobileMenu()" class="block text-sm font-bold hover:text-brandAccent">Contact & Consultation</a>
+            <div class="pt-2 flex flex-col gap-2">
+                <a href="https://calendly.com/khushnama-davar-accessfs/30min" target="_blank" data-calendly class="w-full py-2.5 bg-brandAccent text-white text-center font-bold text-xs rounded-xl shadow-glow-emerald">
+                    Schedule Call
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="w-full py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-8">
+        <div class="custom-card rounded-3xl p-6 sm:p-10 shadow-soft-card">
+            <div>
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-8 space-y-6">
+                        <div class="space-y-2">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 bg-slate-100 text-brandPrimary rounded-full text-xs font-bold">
+                                <i class="fa-solid fa-house-chimney text-brandAccent"></i>
+                                <span>Protection Write-Up</span>
+                            </div>
+                            <h1 class="font-display font-bold text-2xl text-brandPrimary">Home &amp; Contents Protection</h1>
+                            <p class="text-xs sm:text-sm font-semibold text-brandAccentDark">Safeguard your structure, belongings, and household continuity.</p>
+                        </div>
+                        <p class="text-xs sm:text-sm text-brandSecondary leading-relaxed bg-slate-50 p-4 rounded-2xl border border-slate-200/80 font-medium">Home insurance provides two primary safeguards: Buildings Cover (structural protection for walls, roof, permanent fixtures, and mortgage lender security) and Contents Cover (protecting furniture, personal electronics, jewellery, and daily household items).</p>
+                        <div class="space-y-3">
+                            <h2 class="font-display font-bold text-sm text-brandPrimary">Key Benefits &amp; Features:</h2>
+                            <ul class="space-y-2 text-xs sm:text-sm text-brandSecondary font-medium">
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-brandAccent mt-0.5 text-sm"></i><span>Buildings coverage against flood, fire, storm damage, and subsidence</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-brandAccent mt-0.5 text-sm"></i><span>Contents replacement on a new-for-old basis for household valuables</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-brandAccent mt-0.5 text-sm"></i><span>Alternative accommodation costs if your property becomes temporarily uninhabitable</span></li>
+                                <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-brandAccent mt-0.5 text-sm"></i><span>Public liability protection as a property owner or occupier</span></li>
+                            </ul>
+                        </div>
+                        <div class="p-4 bg-emerald-50/60 rounded-2xl border border-emerald-100 text-xs sm:text-sm space-y-1">
+                            <span class="font-bold text-brandAccentDark block">Practical Application:</span>
+                            <p class="text-slate-700 leading-relaxed font-medium">Case Study: A ruptured pipe in a three-bedroom home damaged hardwood flooring and structural drywall. Buildings cover paid £18,500 for drying and restorative carpentry, while Contents cover replaced £6,200 of damaged furniture.</p>
+                        </div>
+                        <div class="p-4 bg-slate-100 rounded-2xl border border-slate-200 space-y-1">
+                            <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-brandPrimary"><i class="fa-solid fa-circle-exclamation text-amber-600"></i><span>Policy Exclusions &amp; Important Conditions:</span></div>
+                            <p class="text-xs sm:text-sm text-slate-800 leading-relaxed font-medium">Standard Policy Exclusions: Wear and tear, gradual deterioration, un-notified properties left vacant for over 30 or 60 consecutive days, or unapproved structural renovations.</p>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-4 bg-slate-900 text-white p-6 rounded-2xl space-y-5 border border-slate-800">
+                        <div class="space-y-1">
+                            <span class="text-[10px] text-brandAccent font-bold uppercase tracking-wider block">Advisor Review</span>
+                            <h2 class="font-display font-bold text-base text-white">Discuss Home &amp; Contents Protection</h2>
+                        </div>
+                        <p class="text-xs text-slate-300 leading-relaxed font-medium">Every situation is different. Book a call to discuss how this cover fits into your wider financial plan.</p>
+                        <a href="https://calendly.com/khushnama-davar-accessfs/30min" target="_blank" data-calendly class="w-full py-3 bg-brandAccent hover:bg-brandAccentDark text-white font-bold text-xs rounded-xl shadow-glow-emerald transition flex items-center justify-center gap-2"><i class="fa-solid fa-calendar-check"></i><span>Schedule Discussion</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Protection Risk Warning Banner directly under tabs -->
+        <div class="p-4 bg-amber-50/90 rounded-2xl border-2 border-amber-300 text-xs sm:text-sm text-amber-950 font-semibold leading-relaxed flex items-start gap-3 shadow-sm">
+            <i class="fa-solid fa-triangle-exclamation text-amber-600 text-lg mt-0.5 flex-shrink-0"></i>
+            <div>
+                <strong>⚠️ Important Protection Warning:</strong> Protection policies require ongoing premium payments to remain in force. If you stop paying premiums, your cover will lapse and you will no longer be protected. Policies generally have no cash-in value at any time.
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Book a free call: short form at the top of the page -->
+    <section id="book-call" class="bg-brandPrimary text-white px-4 sm:px-6 lg:px-8 py-5 relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <div id="formIntro" class="form-intro">
+                <img src="khushnama-davar.jpg" width="64" height="64" alt="Khushnama Davar">
+                <div>
+                    <p class="form-intro-title" id="formIntroTitle">Protection advice in plain English</p>
+                    <p class="form-intro-text" id="formIntroText">Khushnama Davar is an adviser with Access Financial Services Limited, an FCA regulated firm.</p>
+                </div>
+            </div>
+            <form action="https://formsubmit.co/khushzubin@gmail.com" method="POST" data-lead-method="book_call_form" class="grid gap-3 lg:grid-cols-12 items-end text-xs">
+                <input type="hidden" name="_subject" value="New Website Free Call Request">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="https://khushinsurance.co.uk/thank-you.html">
+                <input type="hidden" name="came_from" value="Not known">
+                <input type="hidden" name="_cc" value="khushnama.davar@accessfs.co.uk">
+                <div class="lg:col-span-12 space-y-1 lg:space-y-0 lg:flex lg:items-baseline lg:gap-3">
+                    <h2 class="font-display font-extrabold text-lg flex items-center gap-2"><i class="fa-solid fa-calendar-check text-brandAccent"></i> Book a free call</h2>
+                    <p class="text-slate-300 font-medium">Leave your details and I'll call you back.</p>
+                </div>
+                <div class="lg:col-span-2 space-y-1">
+                    <label for="callName" class="font-bold text-slate-200">Name *</label>
+                    <input type="text" name="name" id="callName" required autocomplete="name" placeholder="John Smith" class="w-full p-2.5 rounded-xl text-brandPrimary bg-white border border-slate-200 focus:outline-none focus:border-brandAccent">
+                </div>
+                <div class="lg:col-span-2 space-y-1">
+                    <label for="callPhone" class="font-bold text-slate-200">Phone *</label>
+                    <input type="tel" name="phone" id="callPhone" required autocomplete="tel" placeholder="07123 456 789" class="w-full p-2.5 rounded-xl text-brandPrimary bg-white border border-slate-200 focus:outline-none focus:border-brandAccent">
+                </div>
+                <div class="lg:col-span-3 space-y-1">
+                    <label for="callEmail" class="font-bold text-slate-200">Email *</label>
+                    <input type="email" name="email" id="callEmail" required autocomplete="email" placeholder="john@example.com" class="w-full p-2.5 rounded-xl text-brandPrimary bg-white border border-slate-200 focus:outline-none focus:border-brandAccent">
+                </div>
+                <div class="lg:col-span-3 space-y-1">
+                    <label for="callTopic" class="font-bold text-slate-200">What would you like to talk about?</label>
+                    <select name="topic" id="callTopic" class="w-full p-2.5 rounded-xl text-brandPrimary bg-white border border-slate-200 focus:outline-none focus:border-brandAccent font-medium">
+                        <option value="Comprehensive Protection Review">Comprehensive Protection Review</option>
+                        <option value="Life Insurance (Term)">Term Life Cover</option><option value="Family Income Benefit">Family Income Benefit</option>
+                        <option value="Income Protection">Income Protection</option>
+                        <option value="Critical Illness Cover">Critical Illness Cover</option>
+                        <option value="Home & Contents Insurance" selected>Home & Contents Insurance</option>
+                        <option value="Whole-of-Life Policies">Whole-of-Life Policies</option>
+                        <option value="Estate Planning / Will Writing">Estate Planning / Will Writing</option>
+                    </select>
+                </div>
+                <div class="lg:col-span-2 form-send">
+                    <button type="submit" class="w-full py-3 bg-brandAccent hover:bg-brandAccentDark text-white font-bold text-sm rounded-xl shadow-glow-emerald transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-phone"></i><span>Call me back</span>
+                    </button>
+                </div>
+                <label class="form-consent lg:col-span-12 flex items-start gap-2 text-slate-300 font-medium cursor-pointer">
+                    <input type="checkbox" name="privacy_consent" required class="mt-0.5 rounded border-slate-300 text-brandAccent flex-shrink-0">
+                    <span>I consent to my personal data being processed in accordance with the
+                        <button type="button" onclick="openModal('privacyModal')" class="underline font-bold text-white hover:text-brandAccent">Privacy Policy</button> for the purpose of handling my enquiry.</span>
+                </label>
+            </form>
+        </div>
+    </section>
+
+    <section class="w-full py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-4">
+        <h2 class="font-display font-bold text-xl text-brandPrimary">Other protection guides</h2>
+        <div class="flex flex-wrap gap-3">
+                <a href="life-insurance.html" class="px-4 py-2.5 rounded-xl font-bold text-xs whitespace-nowrap transition bg-white text-brandSecondary hover:text-brandPrimary border border-slate-200">Term Life Cover</a>
+                <a href="family-income-benefit.html" class="px-4 py-2.5 rounded-xl font-bold text-xs whitespace-nowrap transition bg-white text-brandSecondary hover:text-brandPrimary border border-slate-200">Family Income Benefit</a>
+                <a href="income-protection.html" class="px-4 py-2.5 rounded-xl font-bold text-xs whitespace-nowrap transition bg-white text-brandSecondary hover:text-brandPrimary border border-slate-200">Income Protection</a>
+                <a href="critical-illness-cover.html" class="px-4 py-2.5 rounded-xl font-bold text-xs whitespace-nowrap transition bg-white text-brandSecondary hover:text-brandPrimary border border-slate-200">Critical Illness Cover</a>
+                <a href="whole-of-life-insurance.html" class="px-4 py-2.5 rounded-xl font-bold text-xs whitespace-nowrap transition bg-white text-brandSecondary hover:text-brandPrimary border border-slate-200">Whole-of-Life Policies</a>
+        </div>
+    </section>
+
+    <!-- Footer with Equal Prominence (Text size text-sm text-slate-200) & Required Policy Links -->
+    <footer class="bg-slate-950 text-slate-200 py-12 px-4 sm:px-6 lg:px-8 border-t border-slate-800 text-sm sm:text-base">
+        <div class="max-w-7xl mx-auto space-y-8">
+            
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 border-b border-slate-800 pb-8">
+                <div class="flex items-center space-x-3">
+                    <div class="w-9 h-9 rounded-lg bg-brandAccent text-white flex items-center justify-center font-display font-black text-base">
+                        KD
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-white text-base block">Khushnama Davar</span>
+                        <span class="text-xs text-brandAccent block font-bold">Financial Resiliency Advisor</span>
+                    </div>
+                </div>
+
+                <!-- Footer Nav & Compliance Modals Links -->
+                <div class="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm font-semibold text-slate-300">
+                    <button onclick="openModal('privacyModal')" class="hover:text-brandAccent transition underline">Privacy Policy</button>
+                    <span>•</span>
+                    <button onclick="openModal('complaintsModal')" class="hover:text-brandAccent transition underline">Complaints Policy</button>
+                    <span>•</span>
+                    <button onclick="openModal('vulnerableModal')" class="hover:text-brandAccent transition underline">Vulnerable Customer Policy</button>
+                    <span>•</span>
+                    <a href="https://brokers.accessfs.co.uk/khushnama-z-davar/" target="_blank" rel="noopener" class="hover:text-brandAccent transition underline">Access FS Profile</a>
+                </div>
+            </div>
+
+            <!-- Links to the separate product pages -->
+            <nav aria-label="Protection guides" class="flex flex-wrap items-center gap-4 text-xs sm:text-sm font-semibold text-slate-300">
+                <span class="text-white">Protection guides:</span>
+                <a href="life-insurance.html" class="hover:text-brandAccent transition underline">Term Life Cover</a>
+                <a href="family-income-benefit.html" class="hover:text-brandAccent transition underline">Family Income Benefit</a>
+                <a href="income-protection.html" class="hover:text-brandAccent transition underline">Income Protection</a>
+                <a href="critical-illness-cover.html" class="hover:text-brandAccent transition underline">Critical Illness Cover</a>
+                <a href="whole-of-life-insurance.html" class="hover:text-brandAccent transition underline">Whole-of-Life Policies</a>
+                <a href="home-insurance.html" class="hover:text-brandAccent transition underline">Home &amp; Contents</a>
+            </nav>
+
+            <!-- Risk Warnings & Regulatory Disclosures with Equal Prominence -->
+            <div class="space-y-4 text-sm sm:text-base leading-relaxed text-slate-200 font-medium">
+                <p class="p-4 bg-slate-900 rounded-xl border border-slate-800">
+                    <strong class="text-amber-400 block mb-1">⚠️ Important Protection Warning:</strong>
+                    Protection policies require ongoing premium payments to remain in force. If you stop paying premiums, your cover will lapse and you will no longer be protected. Policies generally have no cash-in value at any time.
+                </p>
+
+                <p>
+                    <strong class="text-white">Regulatory Status:</strong> Access Financial Services Limited is authorised and regulated by the Financial Conduct Authority under No: 301173. Registered office: Unit 1 Furtho Court Towcester Road, Old Stratford, Milton Keynes, MK19 6AN. Company No: 04427489. Khushnama Davar is an adviser with Access Financial Services Limited.
+                </p>
+
+                <p>
+                    <strong class="text-white">Estate Planning Notice:</strong> Will writing and estate planning are not regulated by the Financial Conduct Authority. Where estate planning or will-writing services are required, we act strictly as an introducer to a third-party specialist. These referral services are not covered by the Financial Ombudsman Service or the Financial Services Compensation Scheme.
+                </p>
+            </div>
+
+            <div class="pt-4 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400 gap-2 border-t border-slate-900">
+                <span>© 2026 Khushnama Davar. All Rights Reserved.</span>
+                <span>Designed for FCA Consumer Duty Compliance & Transparency</span>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- Modal: Privacy Policy (Access FS Privacy Statement V3 2025 Full Text) -->
+    <div id="privacyModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-3xl max-w-3xl w-full p-6 sm:p-8 space-y-4 border border-slate-200 shadow-2xl relative max-h-[85vh] overflow-y-auto custom-scrollbar">
+            <button onclick="closeModal('privacyModal')" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center text-sm font-bold">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div class="border-b border-slate-200 pb-3">
+                <span class="text-[10px] font-bold text-brandAccentDark tracking-wider uppercase block">Access Financial Services Ltd</span>
+                <h3 class="font-display font-bold text-xl text-brandPrimary">Privacy Statement V3 2025</h3>
+            </div>
+            
+            <div class="space-y-4 text-xs text-slate-700 leading-relaxed font-medium">
+                <p>
+                    Access Financial Services Ltd takes the privacy and protection of personal data seriously - we therefore ask you to read the following important information which explains how we collect, store and use your personal data.
+                </p>
+
+                <h4 class="font-bold text-brandPrimary text-sm pt-1">1. Who are we?</h4>
+                <p>
+                    Access Financial Services Ltd is registered in England under company number 04427489 and our office address is Unit 1 Furtho Court, Towcester Road, Old Stratford, Milton Keynes, England, MK19 6AN. Access Financial Services Ltd is authorised and regulated by the Financial Conduct Authority under Firm Reference Number 301173.
+                </p>
+
+                <h4 class="font-bold text-brandPrimary text-sm pt-1">2. Legislative Framework</h4>
+                <p>
+                    Under the General Data Protection Regulation (Regulation (EU) 2016/679) (the "GDPR") and the Data Protection Act 2018, we are required to give you certain information about the way your personal information is used. This notice sets out the basis on how any personal information we collect from you, or that you provide to us, will be processed by us.
+                </p>
+
+                <h4 class="font-bold text-brandPrimary text-sm pt-1">3. What do we mean by Personal Data?</h4>
+                <p>
+                    By personal data (or personal information), we mean information that relates to you and is used to identify you, either directly or in conjunction with other material we may hold. In the context of Access Financial Services Ltd providing you with advice and guidance in relation to your requirements, your Personal Data may include: Name, Date of Birth, Gender, Nationality, Civil/Marital Status, Contact Details, Addresses, Employment & remuneration information, Bank account details, tax information, liabilities, personal credit history, income and expenditure.
+                </p>
+
+                <h4 class="font-bold text-brandPrimary text-sm pt-1">4. Special Category Data & Criminal Disclosures</h4>
+                <p>
+                    Certain types of personal data are considered more sensitive (health, ethnic origin, genetic data). The arrangement of certain protection insurance policies may involve disclosure of health or criminal disclosures for underwriting, claims and fraud management. In order to process Special Category Data, explicit consent is required.
+                </p>
+
+                <h4 class="font-bold text-brandPrimary text-sm pt-1">5. Why do we collect information from you?</h4>
+                <p>
+                    We collect personal information to provide advice and products requested under 'Legitimate Interest', to retain records to comply with Legal & Regulatory obligations, and to communicate relevant products where consented.
+                </p>
+
+                <h4 class="font-bold text-brandPrimary text-sm pt-1">6. How we protect and retain your data</h4>
+                <p>
+                    We store your Personal Data on secure computer systems accessible only by staff providing services to you. Data is retained for a minimum of six years, or indefinitely where required by regulatory obligations.
+                </p>
+
+                <h4 class="font-bold text-brandPrimary text-sm pt-1">7. Your Rights under GDPR</h4>
+                <ul class="list-disc pl-5 space-y-1">
+                    <li><strong>Right of Access:</strong> Request a copy of your personal data within 30 days.</li>
+                    <li><strong>Right to Rectification:</strong> Request correction of inaccurate or incomplete data.</li>
+                    <li><strong>Right to Erasure:</strong> Request deletion of data where legal/regulatory obligations allow.</li>
+                    <li><strong>Right to Data Transfer:</strong> Request transfer of data to another data controller.</li>
+                </ul>
+
+                <h4 class="font-bold text-brandPrimary text-sm pt-1">8. Data Protection Contact & ICO</h4>
+                <div class="p-3 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
+                    <p class="font-bold text-brandPrimary">Karl Wilkinson (Data Controller Contact):</p>
+                    <p>Email: <a href="mailto:info@accessfs.co.uk" class="text-brandAccentDark underline">info@accessfs.co.uk</a> | Phone: 0800 999 3939</p>
+                    <p>Address: Unit 1 Furtho Court, Towcester Road, Old Stratford, Milton Keynes, MK19 6AN</p>
+                    <p class="pt-1 text-slate-500">You may also lodge complaints with the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk" target="_blank" rel="noopener" class="underline">ico.org.uk</a>.</p>
+                </div>
+            </div>
+
+            <button onclick="closeModal('privacyModal')" class="w-full py-3 bg-brandPrimary text-white font-bold text-xs rounded-xl mt-4">
+                Close Statement
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal: Complaints Policy -->
+    <div id="complaintsModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 space-y-4 border border-slate-200 shadow-2xl relative max-h-[85vh] overflow-y-auto custom-scrollbar">
+            <button onclick="closeModal('complaintsModal')" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center text-sm font-bold">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <h3 class="font-display font-bold text-xl text-brandPrimary border-b border-slate-200 pb-3">Complaints Handling Policy</h3>
+            
+            <div class="space-y-3 text-xs text-slate-700 leading-relaxed font-medium">
+                <p>
+                    Our aim is to provide a high-quality, professional protection advisory service. If you are ever dissatisfied with any aspect of our service, please let us know so we can investigate and resolve the matter promptly.
+                </p>
+                <h4 class="font-bold text-brandPrimary text-sm pt-2">How to Submit a Complaint</h4>
+                <p>You can lodge a formal complaint in writing or by email to:</p>
+                <div class="p-3 bg-slate-50 rounded-xl border border-slate-200 font-mono text-[11px] text-slate-800">
+                    Access Financial Services Limited<br>
+                    Complaints Department<br>
+                    Unit 1 Furtho Court Towcester Road, Old Stratford, Milton Keynes, MK19 6AN<br>
+                    Email: complaints@accessfs.co.uk
+                </div>
+                
+                <h4 class="font-bold text-brandPrimary text-sm pt-2">Financial Ombudsman Service (FOS)</h4>
+                <p>If you cannot settle your complaint with us, you may be entitled to refer it to the Financial Ombudsman Service. Full details are available at <a href="https://www.financial-ombudsman.org.uk" target="_blank" rel="noopener" class="text-brandAccentDark font-bold underline">www.financial-ombudsman.org.uk</a>.</p>
+            </div>
+
+            <button onclick="closeModal('complaintsModal')" class="w-full py-3 bg-brandPrimary text-white font-bold text-xs rounded-xl mt-4">
+                Close Policy
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal: Vulnerable Customer Policy -->
+    <div id="vulnerableModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 space-y-4 border border-slate-200 shadow-2xl relative max-h-[85vh] overflow-y-auto custom-scrollbar">
+            <button onclick="closeModal('vulnerableModal')" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center text-sm font-bold">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <h3 class="font-display font-bold text-xl text-brandPrimary border-b border-slate-200 pb-3">Vulnerable Customer Support Policy</h3>
+            
+            <div class="space-y-3 text-xs text-slate-700 leading-relaxed font-medium">
+                <p>
+                    In accordance with the FCA Consumer Duty framework, we are dedicated to ensuring fair treatment and suitable outcomes for all clients, particularly those experiencing circumstances that may make them vulnerable.
+                </p>
+                <h4 class="font-bold text-brandPrimary text-sm pt-2">Adapting Our Service</h4>
+                <p>Vulnerability can affect anyone due to health conditions, major life events, financial shocks, or capability constraints. We provide customised communication options, flexible review scheduling, larger font documentation, or joint consultation sessions with trusted family members upon request.</p>
+                
+                <p class="pt-1">If you require specific support or reasonable adjustments during your consultation, please inform Khushnama Davar in complete confidence.</p>
+            </div>
+
+            <button onclick="closeModal('vulnerableModal')" class="w-full py-3 bg-brandPrimary text-white font-bold text-xs rounded-xl mt-4">
+                Close Policy
+            </button>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toastMessage" class="fixed bottom-5 right-5 z-50 bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-800 flex items-center gap-3 hidden text-xs font-bold">
+        <i class="fa-solid fa-circle-check text-brandAccent text-base"></i>
+        <span id="toastText">Request sent successfully!</span>
+    </div>
+
+    <script>
+        function toggleMobileMenu() {
+            var menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+            document.getElementById('menuIcon').className = menu.classList.contains('hidden') ? 'fa-solid fa-bars text-xl' : 'fa-solid fa-xmark text-xl';
+        }
+        function openModal(id) { document.getElementById(id).classList.remove('hidden'); }
+        function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+    </script>
+    <!-- Mobile call bar: hidden while an enquiry form is on screen -->
+    <div id="callBar" class="off">
+        <a class="bar-call" href="tel:+447391855559"><i class="fa-solid fa-phone"></i> Call</a>
+        <a class="bar-book" href="#book-call"><i class="fa-solid fa-calendar-check"></i> Book a free call</a>
+    </div>
+
+    <!-- Cookie consent banner -->
+    <div id="cookieBanner" class="fixed bottom-0 inset-x-0 z-50 p-4 hidden" role="dialog" aria-live="polite" aria-label="Cookie consent">
+        <div class="max-w-3xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-xl p-5 text-xs text-slate-700 flex flex-col md:flex-row md:items-center gap-4">
+            <p class="flex-1 leading-relaxed">
+                We use cookies from Google Analytics and Meta to understand how visitors use this site and to measure our adverts. They are only set if you accept.
+                See our <button type="button" onclick="openModal('privacyModal')" class="underline font-bold">Privacy Policy</button>.
+            </p>
+            <div class="flex gap-2 flex-shrink-0">
+                <button type="button" id="cookieReject" class="px-4 py-2.5 rounded-xl border border-slate-300 font-bold hover:bg-slate-100">Reject</button>
+                <button type="button" id="cookieAccept" class="px-4 py-2.5 rounded-xl border border-slate-300 font-bold hover:bg-slate-100">Accept</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Cookie consent: remember the choice and tell Google and Meta
+        (function () {
+            var banner = document.getElementById('cookieBanner');
+            var stored = null; try { stored = localStorage.getItem('cookie_consent'); } catch (e) {}
+            if (!stored) banner.classList.remove('hidden');
+            function choose(value) {
+                try { localStorage.setItem('cookie_consent', value); } catch (e) {}
+                var g = value === 'granted' ? 'granted' : 'denied';
+                gtag('consent', 'update', { analytics_storage: g, ad_storage: g, ad_user_data: g, ad_personalization: g });
+                if (window.fbq) fbq('consent', value === 'granted' ? 'grant' : 'revoke');
+                banner.classList.add('hidden');
+            }
+            document.getElementById('cookieAccept').addEventListener('click', function () { choose('granted'); });
+            document.getElementById('cookieReject').addEventListener('click', function () { choose('denied'); });
+        })();
+
+        // Tell the enquiry email where the visitor came from (advert or website name only)
+        (function () {
+            var p = new URLSearchParams(location.search), from = '';
+            if (p.get('utm_source') || p.get('utm_campaign')) {
+                from = [p.get('utm_source'), p.get('utm_campaign'), p.get('utm_content')].filter(Boolean).join(' / ');
+            } else if (document.referrer) {
+                try { from = new URL(document.referrer).hostname; } catch (e) {}
+            }
+            from = (from || 'Direct or not known') + ' (page: ' + location.pathname + ')';
+            document.querySelectorAll('input[name="came_from"]').forEach(function (i) { i.value = from; });
+
+            // Show the mobile call bar only when no enquiry form is on screen
+            var bar = document.getElementById('callBar');
+            var forms = document.querySelectorAll('#book-call, #contact');
+            if ('IntersectionObserver' in window) {
+                var seen = new Set();
+                var io = new IntersectionObserver(function (es) {
+                    es.forEach(function (e) { e.isIntersecting ? seen.add(e.target) : seen.delete(e.target); });
+                    bar.classList.toggle('off', seen.size > 0);
+                });
+                forms.forEach(function (f) { io.observe(f); });
+            } else { bar.classList.remove('off'); }
+        })();
+
+        // Lead tracking: contact form sends and email link clicks go to Google Analytics (generate_lead) and the Meta Pixel (Lead)
+        (function () {
+            // topic = the product the visitor picked on the form (no personal details are sent)
+            function trackLead(method, topic) {
+                topic = topic || 'Not stated';
+                try { gtag('event', 'generate_lead', { method: method, lead_topic: topic }); } catch (e) {}
+                try { if (window.fbq) fbq('track', 'Lead', { content_category: topic }); } catch (e) {}
+            }
+            // Both forms: the "Book a free call" form at the top and the contact form
+            document.querySelectorAll('form[action*="formsubmit.co"]').forEach(function (form) {
+                form.addEventListener('submit', function (e) {
+                    if (form.dataset.leadSent) return;
+                    e.preventDefault();
+                    form.dataset.leadSent = '1';
+                    trackLead(form.dataset.leadMethod || 'contact_form', (form.querySelector('[name="topic"]') || {}).value);
+                    // Give the tracking a moment to send before leaving for the form service
+                    setTimeout(function () { form.submit(); }, 400);
+                });
+            });
+            document.querySelectorAll('a[href^="mailto:"]').forEach(function (a) {
+                a.addEventListener('click', function () { trackLead('email'); });
+            });
+            document.querySelectorAll('a[href^="tel:"]').forEach(function (a) {
+                a.addEventListener('click', function () { trackLead('phone'); });
+            });
+
+            // Visitors from the family income benefit ads: pick that topic on both forms (they can change it)
+            var params = new URLSearchParams(window.location.search);
+            var adText = ((params.get('utm_campaign') || '') + ' ' + (params.get('utm_term') || '')).toLowerCase();
+            if (adText.indexOf('family income') !== -1) {
+                document.querySelectorAll('select[name="topic"]').forEach(function (s) { s.value = 'Family Income Benefit'; });
+            }
+
+            // Calendly: "Schedule" buttons open the booking page in a pop-up on this site.
+            // A completed booking counts as a lead (method "calendly"). No personal details are sent.
+            var calendlyLoading = false;
+            function loadCalendly(done, fail) {
+                if (window.Calendly) { done(); return; }
+                if (calendlyLoading) return;
+                calendlyLoading = true;
+                var css = document.createElement('link');
+                css.rel = 'stylesheet'; css.href = 'https://assets.calendly.com/assets/external/widget.css';
+                document.head.appendChild(css);
+                var js = document.createElement('script');
+                js.src = 'https://assets.calendly.com/assets/external/widget.js'; js.async = true;
+                js.onload = function () { calendlyLoading = false; window.Calendly ? done() : fail(); };
+                js.onerror = function () { calendlyLoading = false; fail(); };
+                document.head.appendChild(js);
+            }
+            var adTopic = 'Home & Contents Insurance';
+            document.querySelectorAll('a[data-calendly]').forEach(function (a) {
+                a.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    var url = a.href;
+                    var utm = {};
+                    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
+                        var v = params.get(k); if (v) utm[k.replace(/_([a-z])/g, function (m, c) { return c.toUpperCase(); })] = v;
+                    });
+                    loadCalendly(
+                        function () { Calendly.initPopupWidget({ url: url, utm: utm }); },
+                        // If Calendly can't load (blocked or offline), go to the booking page instead
+                        function () { window.location.href = url; }
+                    );
+                });
+            });
+            window.addEventListener('message', function (e) {
+                if (e.origin !== 'https://calendly.com' || !e.data || e.data.event !== 'calendly.event_scheduled') return;
+                trackLead('calendly', adTopic);
+            });
+        })();
+    </script>
+</body>
+</html>

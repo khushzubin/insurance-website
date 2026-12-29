@@ -34,13 +34,10 @@ try { if (localStorage.getItem('cookie_consent') !== 'granted') { fbq('consent',
 fbq('init', '1485795380152608');
 fbq('track', 'PageView');
 </script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
-/></noscript>
 <!-- End Meta Pixel Code -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Khushnama Davar | Protection Adviser (UK)</title>
+    <title>Khushnama Davar | Financial Resiliency Advisor</title>
     <meta name="description" content="London adviser: plain-English advice on life insurance, income protection, serious and critical illness, family income and home cover. Book a free review.">
     <link rel="canonical" href="https://khushinsurance.co.uk/">
     <meta name="author" content="Khushnama Davar">
@@ -54,14 +51,14 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
     <meta property="og:locale" content="en_GB">
     <meta property="og:url" content="https://khushinsurance.co.uk/">
     <meta property="og:site_name" content="Khushnama Davar | Financial Resiliency Advisor">
-    <meta property="og:title" content="Khushnama Davar | Protection Adviser (UK)">
+    <meta property="og:title" content="Khushnama Davar | Financial Resiliency Advisor">
     <meta property="og:description" content="Plain-English protection advice for individuals and families in London and across the UK: life insurance, income protection, serious and critical illness, family income and home cover. Book a free review.">
     <meta property="og:image" content="https://khushinsurance.co.uk/khushnama-davar.jpg">
     <meta property="og:image:width" content="701">
     <meta property="og:image:height" content="777">
     <meta property="og:image:alt" content="Khushnama Davar, Financial Resiliency Advisor">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Khushnama Davar | Protection Adviser (UK)">
+    <meta name="twitter:title" content="Khushnama Davar | Financial Resiliency Advisor">
     <meta name="twitter:description" content="Plain-English advice on life insurance, income protection, serious and critical illness, family income and home cover in London and across the UK. Book a free review.">
     <meta name="twitter:image" content="https://khushinsurance.co.uk/khushnama-davar.jpg">
 
@@ -166,6 +163,29 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
             border-color: #0F172A !important;
             box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
         }
+
+        /* Enquiry form and mobile call bar */
+        .form-intro { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+        .form-intro img { width: 64px; height: 64px; border-radius: 16px; object-fit: cover; object-position: top; flex-shrink: 0; }
+        .form-intro-title { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 21px; line-height: 1.2; }
+        .form-intro-text { font-size: 14px; line-height: 1.45; color: #CBD5E1; margin-top: 4px; }
+        #callBar { display: none; }
+        @media (min-width: 1024px) { .form-intro.home-default { display: none; } }
+        @media (max-width: 1023px) {
+            #book-call input:not([type="checkbox"]), #book-call select,
+            #contact input:not([type="checkbox"]), #contact select, #contact textarea { font-size: 16px; }
+            #book-call label, #book-call p { font-size: 14px; }
+            #book-call .form-consent { order: 1; }
+            #book-call .form-send { order: 2; }
+            #callBar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: flex; gap: 10px;
+                padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: #0F172A; border-top: 1px solid #334155; }
+            #callBar.off { display: none; }
+            #callBar a { flex: 1; min-height: 46px; display: flex; align-items: center; justify-content: center; gap: 8px;
+                border-radius: 12px; color: #fff; font-weight: 700; font-size: 14px; }
+            #callBar .bar-call { border: 1px solid #64748B; }
+            #callBar .bar-book { background: #047857; }
+            footer { padding-bottom: 110px !important; }
+        }
     </style>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-brandAccent selection:text-white">
@@ -255,10 +275,19 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
     <!-- Book a free call: short form at the top of the page -->
     <section id="book-call" class="bg-brandPrimary text-white px-4 sm:px-6 lg:px-8 py-5 relative z-10">
         <div class="max-w-7xl mx-auto">
+            <div id="formIntro" class="form-intro home-default">
+                <img src="khushnama-davar.jpg" width="64" height="64" alt="Khushnama Davar">
+                <div>
+                    <p class="form-intro-title" id="formIntroTitle">Protection advice in plain English</p>
+                    <p class="form-intro-text" id="formIntroText">Khushnama Davar is an adviser with Access Financial Services Limited, an FCA regulated firm.</p>
+                </div>
+            </div>
             <form action="https://formsubmit.co/khushzubin@gmail.com" method="POST" data-lead-method="book_call_form" class="grid gap-3 lg:grid-cols-12 items-end text-xs">
                 <input type="hidden" name="_subject" value="New Website Free Call Request">
                 <input type="hidden" name="_template" value="table">
                 <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="https://khushinsurance.co.uk/thank-you.html">
+                <input type="hidden" name="came_from" value="Not known">
                 <input type="hidden" name="_cc" value="khushnama.davar@accessfs.co.uk">
                 <div class="lg:col-span-12 space-y-1 lg:space-y-0 lg:flex lg:items-baseline lg:gap-3">
                     <h2 class="font-display font-extrabold text-lg flex items-center gap-2"><i class="fa-solid fa-calendar-check text-brandAccent"></i> Book a free call</h2>
@@ -266,11 +295,11 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
                 </div>
                 <div class="lg:col-span-2 space-y-1">
                     <label for="callName" class="font-bold text-slate-200">Name *</label>
-                    <input type="text" name="name" id="callName" required placeholder="John Smith" class="w-full p-2.5 rounded-xl text-brandPrimary bg-white border border-slate-200 focus:outline-none focus:border-brandAccent">
+                    <input type="text" name="name" id="callName" required autocomplete="name" placeholder="John Smith" class="w-full p-2.5 rounded-xl text-brandPrimary bg-white border border-slate-200 focus:outline-none focus:border-brandAccent">
                 </div>
                 <div class="lg:col-span-2 space-y-1">
                     <label for="callPhone" class="font-bold text-slate-200">Phone *</label>
-                    <input type="tel" name="phone" id="callPhone" required placeholder="07123 456 789" class="w-full p-2.5 rounded-xl text-brandPrimary bg-white border border-slate-200 focus:outline-none focus:border-brandAccent">
+                    <input type="tel" name="phone" id="callPhone" required autocomplete="tel" placeholder="07123 456 789" class="w-full p-2.5 rounded-xl text-brandPrimary bg-white border border-slate-200 focus:outline-none focus:border-brandAccent">
                 </div>
                 <div class="lg:col-span-3 space-y-1">
                     <label for="callEmail" class="font-bold text-slate-200">Email *</label>
@@ -288,12 +317,12 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
                         <option value="Estate Planning / Will Writing">Estate Planning / Will Writing</option>
                     </select>
                 </div>
-                <div class="lg:col-span-2">
+                <div class="lg:col-span-2 form-send">
                     <button type="submit" class="w-full py-3 bg-brandAccent hover:bg-brandAccentDark text-white font-bold text-sm rounded-xl shadow-glow-emerald transition flex items-center justify-center gap-2">
                         <i class="fa-solid fa-phone"></i><span>Call me back</span>
                     </button>
                 </div>
-                <label class="lg:col-span-12 flex items-start gap-2 text-slate-300 font-medium cursor-pointer">
+                <label class="form-consent lg:col-span-12 flex items-start gap-2 text-slate-300 font-medium cursor-pointer">
                     <input type="checkbox" name="privacy_consent" required class="mt-0.5 rounded border-slate-300 text-brandAccent flex-shrink-0">
                     <span>I consent to my personal data being processed in accordance with the
                         <button type="button" onclick="openModal('privacyModal')" class="underline font-bold text-white hover:text-brandAccent">Privacy Policy</button> for the purpose of handling my enquiry.</span>
@@ -420,8 +449,15 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
                 <span class="text-xs font-bold uppercase tracking-widest text-brandAccentDark bg-emerald-50 border border-emerald-200 px-3.5 py-1 rounded-full">Background & Advisory Philosophy</span>
                 <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brandPrimary">About Khushnama Davar</h2>
                 <p class="text-sm sm:text-base text-brandSecondary leading-relaxed pt-2 font-medium">
-                    Khushnama Davar spent more than three decades in transaction banking and risk management before becoming a protection adviser with Access Financial Services. That background shapes a practical approach: looking at your income, mortgage and dependants, then explaining your life insurance, income protection and critical illness options in plain English so you can decide with confidence.
+                    Khushnama Davar spent more than three decades in transaction banking and risk management before becoming a Financial Resiliency Advisor with Access Financial Services. That background shapes a practical approach: looking at your income, mortgage and dependants, then explaining your life insurance, income protection and critical illness options in plain English so you can decide with confidence.
                 </p>
+            </div>
+
+            <!-- Personal story (approved December 2026) -->
+            <div class="max-w-3xl mx-auto p-5 bg-white rounded-2xl border border-slate-200 shadow-soft-card space-y-3 border-l-4 border-l-brandAccent">
+                <h3 class="font-display font-bold text-xl text-brandPrimary">Why I became a Financial Resiliency Advisor</h3>
+                <p class="text-sm sm:text-base text-brandSecondary leading-relaxed font-medium">In 2019 I suffered strokes caused by a vascular malformation in my brain stem. Recovery took more than 18 months. During that time, my own critical illness and income protection policies covered our rent, council tax, utilities and groceries. Today I help individuals and families put their own protection in place.</p>
+                <p class="text-sm sm:text-base text-brandSecondary leading-relaxed font-medium">This is my own experience. Every policy is different, and whether a claim is paid depends on the policy terms and your circumstances.</p>
             </div>
 
             <!-- 4 Advisory Pillars with exact requested titles and copy -->
@@ -532,7 +568,7 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
                             <h3 class="font-display font-bold text-2xl text-brandPrimary">Home &amp; Contents Protection</h3>
                             <p class="text-xs sm:text-sm font-semibold text-brandAccentDark">Safeguard your structure, belongings, and household continuity.</p>
                         </div>
-                        <p class="text-xs sm:text-sm text-brandSecondary leading-relaxed bg-slate-50 p-4 rounded-2xl border border-slate-200/80 font-medium">Home insurance provides two primary safeguards: Buildings Cover (structural protection for walls, roof, permanent fixtures, and mortgage lender security) and Contents Cover (protecting furniture, personal electronics, jewelry, and daily household items).</p>
+                        <p class="text-xs sm:text-sm text-brandSecondary leading-relaxed bg-slate-50 p-4 rounded-2xl border border-slate-200/80 font-medium">Home insurance provides two primary safeguards: Buildings Cover (structural protection for walls, roof, permanent fixtures, and mortgage lender security) and Contents Cover (protecting furniture, personal electronics, jewellery, and daily household items).</p>
                         <div class="space-y-3">
                             <h4 class="font-display font-bold text-sm text-brandPrimary">Key Benefits &amp; Features:</h4>
                             <ul class="space-y-2 text-xs sm:text-sm text-brandSecondary font-medium">
@@ -1097,22 +1133,24 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
                         <input type="hidden" name="_subject" value="New Website Consultation Request">
                         <input type="hidden" name="_template" value="table">
                         <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="https://khushinsurance.co.uk/thank-you.html">
+                <input type="hidden" name="came_from" value="Not known">
                         <input type="hidden" name="_cc" value="khushnama.davar@accessfs.co.uk">
                         
                         <div class="grid sm:grid-cols-2 gap-4">
                             <div class="space-y-1.5">
                                 <label for="formName" class="font-bold text-brandPrimary">Full Name *</label>
-                                <input type="text" name="name" id="formName" required placeholder="John Smith" class="w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-brandAccent text-xs">
+                                <input type="text" name="name" id="formName" required autocomplete="name" placeholder="John Smith" class="w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-brandAccent text-xs">
                             </div>
                             <div class="space-y-1.5">
                                 <label for="formPhone" class="font-bold text-brandPrimary">Phone Number *</label>
-                                <input type="tel" name="phone" id="formPhone" required placeholder="07123 456 789" class="w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-brandAccent text-xs">
+                                <input type="tel" name="phone" id="formPhone" required autocomplete="tel" placeholder="07123 456 789" class="w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-brandAccent text-xs">
                             </div>
                         </div>
 
                         <div class="space-y-1.5">
                             <label for="formEmail" class="font-bold text-brandPrimary">Email Address *</label>
-                            <input type="email" name="email" id="formEmail" required placeholder="john@example.com" class="w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-brandAccent text-xs">
+                            <input type="email" name="email" id="formEmail" required autocomplete="email" placeholder="john@example.com" class="w-full p-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-brandAccent text-xs">
                         </div>
 
                         <div class="space-y-1.5">
@@ -1182,6 +1220,17 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
                     <a href="https://brokers.accessfs.co.uk/khushnama-z-davar/" target="_blank" rel="noopener" class="hover:text-brandAccent transition underline">Access FS Profile</a>
                 </div>
             </div>
+
+            <!-- Links to the separate product pages -->
+            <nav aria-label="Protection guides" class="flex flex-wrap items-center gap-4 text-xs sm:text-sm font-semibold text-slate-300">
+                <span class="text-white">Protection guides:</span>
+                <a href="life-insurance.html" class="hover:text-brandAccent transition underline">Term Life Cover</a>
+                <a href="family-income-benefit.html" class="hover:text-brandAccent transition underline">Family Income Benefit</a>
+                <a href="income-protection.html" class="hover:text-brandAccent transition underline">Income Protection</a>
+                <a href="critical-illness-cover.html" class="hover:text-brandAccent transition underline">Critical Illness Cover</a>
+                <a href="whole-of-life-insurance.html" class="hover:text-brandAccent transition underline">Whole-of-Life Policies</a>
+                <a href="home-insurance.html" class="hover:text-brandAccent transition underline">Home &amp; Contents</a>
+            </nav>
 
             <!-- Risk Warnings & Regulatory Disclosures with Equal Prominence -->
             <div class="space-y-4 text-sm sm:text-base leading-relaxed text-slate-200 font-medium">
@@ -1348,6 +1397,11 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
             // Visitors from the family income benefit ads see the Family Income write-up first
             var fromFamilyAd = /family income/i.test(new URLSearchParams(location.search).get('utm_campaign') || '');
             switchPolicyTab(fromFamilyAd ? 'family' : 'home');
+            if (fromFamilyAd) {
+                document.getElementById('formIntro').classList.remove('home-default');
+                document.getElementById('formIntroTitle').textContent = 'Family Income Benefit';
+                document.getElementById('formIntroText').textContent = 'Life cover that pays your family a monthly income, not one lump sum.';
+            }
             updateCalculator();
         };
 
@@ -1441,6 +1495,12 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
         }
     </script>
 
+    <!-- Mobile call bar: hidden while an enquiry form is on screen -->
+    <div id="callBar" class="off">
+        <a class="bar-call" href="tel:+447391855559"><i class="fa-solid fa-phone"></i> Call</a>
+        <a class="bar-book" href="#book-call"><i class="fa-solid fa-calendar-check"></i> Book a free call</a>
+    </div>
+
     <!-- Cookie consent banner -->
     <div id="cookieBanner" class="fixed bottom-0 inset-x-0 z-50 p-4 hidden" role="dialog" aria-live="polite" aria-label="Cookie consent">
         <div class="max-w-3xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-xl p-5 text-xs text-slate-700 flex flex-col md:flex-row md:items-center gap-4">
@@ -1469,6 +1529,30 @@ src="https://www.facebook.com/tr?id=1485795380152608&ev=PageView&noscript=1"
             }
             document.getElementById('cookieAccept').addEventListener('click', function () { choose('granted'); });
             document.getElementById('cookieReject').addEventListener('click', function () { choose('denied'); });
+        })();
+
+        // Tell the enquiry email where the visitor came from (advert or website name only)
+        (function () {
+            var p = new URLSearchParams(location.search), from = '';
+            if (p.get('utm_source') || p.get('utm_campaign')) {
+                from = [p.get('utm_source'), p.get('utm_campaign'), p.get('utm_content')].filter(Boolean).join(' / ');
+            } else if (document.referrer) {
+                try { from = new URL(document.referrer).hostname; } catch (e) {}
+            }
+            from = (from || 'Direct or not known') + ' (page: ' + location.pathname + ')';
+            document.querySelectorAll('input[name="came_from"]').forEach(function (i) { i.value = from; });
+
+            // Show the mobile call bar only when no enquiry form is on screen
+            var bar = document.getElementById('callBar');
+            var forms = document.querySelectorAll('#book-call, #contact');
+            if ('IntersectionObserver' in window) {
+                var seen = new Set();
+                var io = new IntersectionObserver(function (es) {
+                    es.forEach(function (e) { e.isIntersecting ? seen.add(e.target) : seen.delete(e.target); });
+                    bar.classList.toggle('off', seen.size > 0);
+                });
+                forms.forEach(function (f) { io.observe(f); });
+            } else { bar.classList.remove('off'); }
         })();
 
         // Lead tracking: contact form sends and email link clicks go to Google Analytics (generate_lead) and the Meta Pixel (Lead)
